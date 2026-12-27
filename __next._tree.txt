@@ -1,2 +1,2 @@
-:HL["/CRM-Pro-Frontend/_next/static/chunks/dde3f6a5bb391632.css","style"]
-0:{"buildId":"YN1s0ifWOBtr0FBsci_Fd","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/CRM-Pro-Frontend/_next/static/chunks/a84e75bc7cdac568.css","style"]
+0:{"buildId":"lqLqp8q2gPwlylHjEE7nU","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
