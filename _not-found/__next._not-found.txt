@@ -1,4 +1,4 @@
 1:"$Sreact.fragment"
-2:I[39756,["/CRM-Pro-Frontend/_next/static/chunks/e87927029a9903ed.js","/CRM-Pro-Frontend/_next/static/chunks/363e805279836622.js","/CRM-Pro-Frontend/_next/static/chunks/74f1b9da08b28ae5.js"],"default"]
-3:I[37457,["/CRM-Pro-Frontend/_next/static/chunks/e87927029a9903ed.js","/CRM-Pro-Frontend/_next/static/chunks/363e805279836622.js","/CRM-Pro-Frontend/_next/static/chunks/74f1b9da08b28ae5.js"],"default"]
-0:{"buildId":"NWaYzoNt3A-kxYmLOgaww","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
+2:I[39756,["/CRM-Pro-Frontend/_next/static/chunks/a65d525658b7745b.js","/CRM-Pro-Frontend/_next/static/chunks/74f1b9da08b28ae5.js","/CRM-Pro-Frontend/_next/static/chunks/a0a4afb16e76355b.js"],"default"]
+3:I[37457,["/CRM-Pro-Frontend/_next/static/chunks/a65d525658b7745b.js","/CRM-Pro-Frontend/_next/static/chunks/74f1b9da08b28ae5.js","/CRM-Pro-Frontend/_next/static/chunks/a0a4afb16e76355b.js"],"default"]
+0:{"buildId":"krgnGit-xbobMIIgFc5qH","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}

@@ -1,3 +1,6 @@
+# CRM Pro — هلدینگ مهر | سامانه مدیریت ارتباط با مشتریان
+# توسعه‌دهنده: امیرعلی محمدی
+
 User-agent: Googlebot
 Allow: /
 
@@ -12,3 +15,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://amiralisite.github.io/CRM-Pro-Frontend/sitemap.xml
