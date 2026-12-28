@@ -1,0 +1,20 @@
+{
+  "name": "CRM Pro — هلدینگ مهر",
+  "short_name": "CRM Pro",
+  "description": "سامانه مدیریت ارتباط با مشتریان هلدینگ مهر — طراحی و توسعه: امیرعلی محمدی",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0d9488",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
